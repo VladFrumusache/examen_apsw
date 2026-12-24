@@ -1,31 +1,10 @@
-## Eroarea 1
+# Civic – Raport de testare
 
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
+## 1. Linkul Ghid
 
-## Eroarea 2
-
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
-
-## Eroarea 3
-
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
-
-## Servicii favorite
-- Componente create sau modificate
-- Unde se păstrează starea și cum se actualizează
-- Teste efectuate și rezultate
+- Pași: din catalog am apăsat „Ghid”.
+- Observat: la `/ajutor` apărea „Pagină inexistentă”.
+- Așteptat: deschiderea ghidului la `/ghid`.
+- Cauză: în `src/App.jsx`, componenta App folosea adrese diferite pentru NavLink și Route.
+- Corecție: am schimbat destinația linkului în `/ghid`.
+- Retestare: se deschide „Ghid de utilizare”. Meniul „Servicii” revine la catalog.
